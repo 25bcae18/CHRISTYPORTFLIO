@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christy Saly Thomas - BCA Portfolio | Frontend & Backend Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <h2><i class="fas fa-crown"></i> Christy Saly Thomas</h2>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Frontend & Backend Developer</h1>
+            <p>BCA 1st Year | Kristu Jayanti College<br>Java(Basic), Python, HTML/CSS, Data Analysis</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary"><i class="fas fa-rocket"></i> View Projects</a>
+                <a href="#contact" class="btn btn-secondary"><i class="fas fa-envelope"></i> Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-java"></i>
+                </div>
+                <h3>Java (Basic)</h3>
+                <p>OOP concepts, basic applications & algorithms</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-html5"></i>
+                </div>
+                <h3>HTML/CSS</h3>
+                <p>Responsive design, modern layouts & animations</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3>Python</h3>
+                <p>Data analysis, ML models, automation scripts</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fas fa-memory"></i>
+                </div>
+                <h3>C (Basic)</h3>
+                <p>Programming fundamentals & data structures</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>Featured Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="project-icon">
+                    <i class="fas fa-road"></i>
+                </div>
+                <h3>Traffic Accidents Analysis</h3>
+                <p>Analyzed 10K+ traffic accident datasets using Python (Pandas, Matplotlib) to identify patterns, peak
+                    hours, weather impact, and prevention strategies.</p>
+                <div class="project-tech">
+                    <span><i class="fab fa-python"></i> Python</span>
+                    <span><i class="fas fa-table"></i> Pandas</span>
+                    <span><i class="fas fa-chart-area"></i> Matplotlib</span>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-icon">
+                    <i class="fas fa-coins"></i>
+                </div>
+                <h3>Salary Prediction Model</h3>
+                <p>Built ML model using Linear Regression to predict salaries based on experience, education, and
+                    skills. Achieved 92% accuracy on test data.</p>
+                <div class="project-tech">
+                    <span><i class="fab fa-python"></i> Python</span>
+                    <span><i class="fas fa-brain"></i> Scikit-learn</span>
+                    <span><i class="fas fa-calculator"></i> Regression</span>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-icon">
+                    <i class="fas fa-gem"></i>
+                </div>
+                <h3>Portfolio Website</h3>
+                <p>This responsive portfolio with working backend contact form system. HTML5, CSS3, JavaScript,
+                    LocalStorage database with real-time stats.</p>
+                <div class="project-tech">
+                    <span><i class="fab fa-html5"></i> HTML/CSS/JS</span>
+                    <span><i class="fas fa-database"></i> LocalStorage</span>
+                    <span><i class="fas fa-mobile-alt"></i> Responsive</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contacts</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <p>christysaly@example.com</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <p>+91-XXXXXXXXXX</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-university"></i>
+                    <p>Kristu Jayanti College, Bengaluru</p>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <div class="input-group">
+                            <i class="fas fa-user"></i>
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="input-group">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="input-group">
+                            <i class="fas fa-comment-alt"></i>
+                            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                    <div id="formStatus"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p><i class="fas fa-heart"></i> © 2026 Christy Saly Thomas | BCA 1st Year | Frontend & Backend Developer</p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
